@@ -1,0 +1,1 @@
+show_debug_message("Destroy enemy 3")

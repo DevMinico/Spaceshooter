@@ -1,0 +1,1 @@
+draw_in_fire(draw_effect)
